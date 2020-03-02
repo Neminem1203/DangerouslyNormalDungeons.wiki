@@ -1,1 +1,1 @@
-Welcome to the aa-javascript wiki!
+Welcome to the Dangerously normal Dungeons (DnD) wiki!
