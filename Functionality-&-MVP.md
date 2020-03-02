@@ -8,7 +8,7 @@ In DangerouslyNormalDungeons (DND for short), user will start off as a regular c
   * Elemental attacks
     * Wind (Pushes you mostly)
     * Ice (Slows you down)
-    * Poison (DoT. Antidote required)
+    * Electric (Stun)
     * Fire (DoT. Can spread)
 * Collect Items and Gold
   * Items - Potions, Keys (Locked Doors in Dungeons)
