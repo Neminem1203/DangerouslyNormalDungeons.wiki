@@ -1,3 +1,5 @@
+[Back to Home](/Neminem1203/DangerouslyNormalDungeons/wiki)
+
 # Timeline
 
 Day 1
