@@ -6,24 +6,24 @@ Day 1
 * Canvas
   * Draw a dungeon (Literally just a box)
   * Draw a character
+* Allow character to walk around
 
 Day 2
-* Allow character to walk around
-* Collect Items on ground
+* Collect items on ground
 * Abilities
+* Random Dungeon
 
 Day 3
 * Monsters
   * AI & Movement
   * Damages player
 * Players HP
-* Random Dungeon
 
 Day 4
 * Weapons 
-  * Probably just Spear, Flail, and some Magic?
+  * Spear, Flail, Magic, etc.
 * Boss Monster
 
 Day 5
-* Finishing up touches?
+* Finishing Touches (Fix Bugs)
 * Bonuses (If given time)
