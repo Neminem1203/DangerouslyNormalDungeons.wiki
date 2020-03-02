@@ -16,10 +16,13 @@ Day 3
 * Monsters
   * AI & Movement
   * Damages player
+* Players HP
+* Random Dungeon
 
 Day 4
 * Weapons 
   * Probably just Spear, Flail, and some Magic?
+* Boss Monster
 
 Day 5
 * Finishing up touches?
