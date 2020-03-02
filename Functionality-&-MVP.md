@@ -4,14 +4,15 @@ In DangerouslyNormalDungeons (DND for short), user will start off as a regular c
 
 * Walk Around (Blocked by Walls and Locked Doors)
   * Randomly Generated Dungeons
-* Fight Monsters and Bosses
-  * Elemental attacks
-    * Wind (Pushes you mostly)
-    * Ice (Slows you down)
-    * Electric (Stun)
-    * Fire (DoT. Can spread)
+* Fight Monsters
 * Collect Items and Gold
   * Items - Potions, Keys (Locked Doors in Dungeons)
+* Simple Attack (Attack monster in front)
+
+
+## Bonus
+In addition, this project will include:
+* Boss Monster
 * Ability Points & EXP System
   * Str - Attack Modifier
   * Dex - Dodge Modifier
@@ -19,13 +20,14 @@ In DangerouslyNormalDungeons (DND for short), user will start off as a regular c
   * Wis - Resistance Modifier (Elemental Resistance)
   * Int - Spell Modifier
   * Cha - Haggle Modifier (Shop)
-* More Weapons (Wide Sweeping Flail, Long Reaching Spears, Magic, Traps)
+* More Weapons (Wide Sweeping Flail, Long Reaching Spears, Magic, Traps, Shield)
   * Magic - Damage, Healing, or Buff
   * Magic would either require a Mana System or something else (Expendable scrolls?)
-
-
-## Bonus
-In addition, this project will include:
+* Elemental attacks
+  * Wind (Pushes you mostly)
+  * Ice (Slows you down)
+  * Electric (Stun)
+  * Fire (Damage over Time. Can spread)
 * Buy Equipment (Shop)
 * Race (Human, Elf, Orc, etc.)
   * Start off the game with different racial qualities (More resistances, stats, ability points)
