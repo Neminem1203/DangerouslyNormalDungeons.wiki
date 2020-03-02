@@ -3,14 +3,14 @@
 # Timeline
 
 Day 1
-* Setup (ALOT of setting up)
-* Canvas
-  * Draw a dungeon (Literally just a box)
-  * Draw a character
-* Allow character to walk around
+* ~~Setup (ALOT of setting up)~~
+* ~~Canvas~~
+  * ~~Draw a dungeon (Literally just a box)~~
+  * ~~Draw a character~~
+* ~~Allow character to walk around~~
 
 Day 2
-* Collect items on ground
+* ~~Collect items on ground~~
 * Abilities
 * Random Dungeon
 
@@ -18,7 +18,7 @@ Day 3
 * Monsters
   * AI & Movement
   * Damages player
-* Players HP
+* ~~Players HP~~
 
 Day 4
 * Weapons 
