@@ -1,1 +1,1 @@
-Welcome to the Dangerously normal Dungeons (DnD) wiki!
+Welcome to the Dangerously Normal Dungeons (DND) wiki!
