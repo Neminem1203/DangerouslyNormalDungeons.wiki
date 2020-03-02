@@ -1,3 +1,5 @@
+[Back to Home](/Neminem1203/DangerouslyNormalDungeons/wiki)
+
 In DangerouslyNormalDungeons (DND for short), user will start off as a regular character. They will be able to:
 
 * Walk Around (Blocked by Walls and Locked Doors)
