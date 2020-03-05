@@ -15,9 +15,9 @@ Day 2
 * Random Dungeon
 
 Day 3
-* Monsters
-  * AI & Movement
-  * Damages player
+* ~~Monsters~~
+  * ~~AI & Movement~~
+  * ~~Damages player~~
 * ~~Players HP~~
 
 Day 4
