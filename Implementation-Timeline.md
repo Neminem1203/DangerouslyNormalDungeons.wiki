@@ -12,7 +12,7 @@ Day 1
 Day 2
 * ~~Collect items on ground~~
 * Abilities
-* Random Dungeon
+* ~~Random Dungeon~~
 
 Day 3
 * ~~Monsters~~
@@ -23,7 +23,6 @@ Day 3
 Day 4
 * Weapons 
   * Spear, Flail, Magic, etc.
-* Boss Monster
 
 Day 5
 * Finishing Touches (Fix Bugs)
